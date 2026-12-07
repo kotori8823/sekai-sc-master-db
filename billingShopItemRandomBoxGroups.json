@@ -226,5 +226,29 @@
     "randomBoxGroupId": 7,
     "resourceBoxId": 35,
     "rate": 40.0
+  },
+  {
+    "id": 45,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 42,
+    "rate": 1.0
+  },
+  {
+    "id": 46,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 43,
+    "rate": 33.0
+  },
+  {
+    "id": 47,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 44,
+    "rate": 33.0
+  },
+  {
+    "id": 48,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 45,
+    "rate": 33.0
   }
 ]
