@@ -7947,6 +7947,46 @@
     "isAvailableWithoutPossession": false
   },
   {
+    "id": 1099,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1099,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1100,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1100,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1101,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1101,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1102,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1102,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1103,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1103,
+    "isEnableSketch": true,
+    "isObtainedByConvert": true,
+    "isAvailableWithoutPossession": false
+  },
+  {
     "id": 1104,
     "mysekaiCraftType": "mysekai_fixture",
     "craftTargetId": 1104,
@@ -8876,6 +8916,486 @@
     "id": 1225,
     "mysekaiCraftType": "mysekai_fixture",
     "craftTargetId": 1225,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1315,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1315,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1316,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1316,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1317,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1317,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1318,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1318,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1319,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1319,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1320,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1320,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1321,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1321,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1322,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1322,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1323,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1323,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1324,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1324,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1325,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1325,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1326,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1326,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1327,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1327,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1328,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1328,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1329,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1329,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1330,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1330,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1331,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1331,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1332,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1332,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1333,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1333,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1334,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1334,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1335,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1335,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1451,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1451,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1452,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1452,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1453,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1453,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1454,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1454,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1455,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1455,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1456,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1456,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1457,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1457,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1458,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1458,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1459,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1459,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1460,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1460,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1461,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1461,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1462,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1462,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1463,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1463,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1464,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1464,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1465,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1465,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1466,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1466,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1467,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1467,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1468,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1468,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1481,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1481,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1482,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1482,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1483,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1483,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1484,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1484,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1485,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1485,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1486,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1486,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1487,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1487,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1488,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1488,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1489,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1489,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1490,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1490,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1491,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1491,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1492,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1492,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1493,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1493,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1494,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1494,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1495,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1495,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1496,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1496,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1497,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1497,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1498,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1498,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1499,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1499,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1500,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1500,
+    "isEnableSketch": false,
+    "isObtainedByConvert": false,
+    "isAvailableWithoutPossession": false
+  },
+  {
+    "id": 1501,
+    "mysekaiCraftType": "mysekai_fixture",
+    "craftTargetId": 1501,
     "isEnableSketch": false,
     "isObtainedByConvert": false,
     "isAvailableWithoutPossession": false

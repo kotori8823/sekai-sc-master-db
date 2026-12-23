@@ -452,7 +452,7 @@
     "gachaId": 208,
     "name": "[复刻]如梦似幻☆梦境般的乐园招募贴纸",
     "assetbundleName": "ceil_item_limited",
-    "convertStartAt": 1687590000000,
+    "convertStartAt": 1803873600000,
     "convertResourceBoxId": 2
   },
   {
@@ -1197,6 +1197,14 @@
     "name": "在「SEKAI」Hello♡美妙的邂逅招募贴纸",
     "assetbundleName": "ceil_item_limited",
     "convertStartAt": 1774195199000,
+    "convertResourceBoxId": 2
+  },
+  {
+    "id": 246,
+    "gachaId": 423,
+    "name": "[复刻]Fly to the future!!招募贴纸",
+    "assetbundleName": "ceil_item_limited",
+    "convertStartAt": 1805083200000,
     "convertResourceBoxId": 2
   },
   {
@@ -2512,6 +2520,14 @@
     "convertResourceBoxId": 2
   },
   {
+    "id": 485,
+    "gachaId": 859,
+    "name": "[复刻]在音乐响起的街角 招募贴纸",
+    "assetbundleName": "ceil_item_limited",
+    "convertStartAt": 1802664000000,
+    "convertResourceBoxId": 2
+  },
+  {
     "id": 487,
     "gachaId": 861,
     "name": "Good to go！招募贴纸",
@@ -2592,14 +2608,6 @@
     "convertResourceBoxId": 2
   },
   {
-    "id": 501,
-    "gachaId": 892,
-    "name": "[復刻]晶莹的回忆 招募贴纸",
-    "assetbundleName": "ceil_item_limited",
-    "convertStartAt": 1803096000000,
-    "convertResourceBoxId": 2
-  },
-  {
     "id": 502,
     "gachaId": 893,
     "name": "[复刻]传递给你♡Live Streaming招募贴纸",
@@ -2637,14 +2645,6 @@
     "name": "A sweet afternoon招募贴纸",
     "assetbundleName": "ceil_item_limited",
     "convertStartAt": 1804651200000,
-    "convertResourceBoxId": 2
-  },
-  {
-    "id": 507,
-    "gachaId": 903,
-    "name": "[复刻]在「SEKAI」Hello♡美妙的邂逅 招募贴纸",
-    "assetbundleName": "ceil_item_limited",
-    "convertStartAt": 1805428800000,
     "convertResourceBoxId": 2
   },
   {
@@ -2717,14 +2717,6 @@
     "name": "后台的秘密 招募贴纸",
     "assetbundleName": "ceil_item",
     "convertStartAt": 1808107200000,
-    "convertResourceBoxId": 2
-  },
-  {
-    "id": 517,
-    "gachaId": 918,
-    "name": "[復刻]永无止境的守护之战 招募贴纸",
-    "assetbundleName": "ceil_item_limited",
-    "convertStartAt": 1808193600000,
     "convertResourceBoxId": 2
   },
   {

@@ -3520,6 +3520,14 @@
     "frameName": "honor_frame_birthday_01_18"
   },
   {
+    "id": 557,
+    "name": "HAPPY BIRTHDAY 绘名 2027",
+    "pronunciation": "はっぴーばーすでーえな2026.4.30",
+    "honorType": "birthday",
+    "backgroundAssetbundleName": "honor_bg_birthday_01_19",
+    "frameName": "honor_frame_birthday_01_19"
+  },
+  {
     "id": 560,
     "name": "HAPPY ANNIVERSARY 铃 2026",
     "pronunciation": "はっぴーあにばーさりーりん2025.12.27",
@@ -3635,6 +3643,12 @@
     "id": 585,
     "name": "最佳创造者 真冬 生日派对 '27",
     "pronunciation": "べすとくりえいたーまふゆばーすでーぱーてぃー26",
+    "honorType": "event"
+  },
+  {
+    "id": 586,
+    "name": "最佳创造者 绘名 生日派对 '27",
+    "pronunciation": "べすとくりえいたーえなばーすでーぱーてぃー26",
     "honorType": "event"
   },
   {
