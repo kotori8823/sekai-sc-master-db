@@ -1527,7 +1527,7 @@
     "id": 195,
     "seq": 30022,
     "name": "庆典甘露（橙色）",
-    "flavorText": "用来培育庆祝镜音铃纪念日所使用花朵的甘露。\n*仅限2027年生日活动使用。",
+    "flavorText": "用来培育庆祝镜音铃纪念日所使用花朵的甘露。\n*仅限2026年生日活动使用。",
     "canUse": false,
     "materialType": "birthday_party_delivery"
   },
@@ -1535,7 +1535,7 @@
     "id": 196,
     "seq": 30023,
     "name": "庆典甘露（黄色）",
-    "flavorText": "用来培育庆祝镜音连纪念日所使用花朵的甘露。\n*仅限2027年纪念日活动使用。",
+    "flavorText": "用来培育庆祝镜音连纪念日所使用花朵的甘露。\n*仅限2026年纪念日活动使用。",
     "canUse": false,
     "materialType": "birthday_party_delivery"
   },
